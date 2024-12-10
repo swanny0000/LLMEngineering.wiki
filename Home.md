@@ -7,5 +7,5 @@ Welcome to the LLMEngineering wiki!
 
 
 To run jupyter lab on laptop:
-*\Documents\github\llm_engineering> venv\Scripts\activate
-*(venv) ...\Documents\github\llm_engineering> jupyter lab
+* ...\Documents\github\llm_engineering> venv\Scripts\activate
+* (venv) ...\Documents\github\llm_engineering> jupyter lab
